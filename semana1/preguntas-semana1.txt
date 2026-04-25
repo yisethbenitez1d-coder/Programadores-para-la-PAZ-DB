@@ -1,0 +1,11 @@
+Pregunta 1 
+Respueata B
+
+pPregunta 2
+Respuesta C
+
+
+Pregunta 3
+Respuesta B
+cat > reflexion-semana1.txt
+
