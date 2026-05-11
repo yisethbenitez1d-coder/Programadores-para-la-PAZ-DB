@@ -1,0 +1,1 @@
+Permite llevar un control claro de los cambios en el proyecto tambien nos ayuda  a recuperar versiones anteriores en caso de errores nos puede ayudar con el trabajo en equipo y evitar conflictos

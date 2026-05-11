@@ -1,0 +1,3 @@
+Repositorio: carpeta donde se guarda el proyecto y su historial.
+Commit: registro de un cambio en el proyecto.
+Push: envia los cambios a GitHub
